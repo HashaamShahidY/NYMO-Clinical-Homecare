@@ -120,22 +120,22 @@ export const WORKFLOW: { t: string; p: string; href: string; icon: IconName; who
    Avoid recognisable packs, spilled pills, syringes close up, ice, lorries and warehouses.
    Files: public/images, credits: public/images/CREDITS.md. A photo that is not there is left out. */
 const PH = {
-  platform: ["operations-team", "Four colleagues look over plans together, with a laptop in front of them"],
+  platform: ["operations-team", "Four colleagues look at a screen together, two of them holding mugs"],
   pharmacy: ["pharmacy-team", "Two people in white coats and blue gloves work side by side at computers"],
   onboarding: ["welcome-call", "A person in a headset smiles at a desk, with colleagues on calls behind"],
   cycles: ["prescription-desk", "A person in a blue tunic smiles as they work at a computer"],
   dispensing: ["clean-room", "A person in protective clothing checks a tablet in a clean room"],
   stock: ["stock-check", "A person in a blue tunic reads a note between shelves of blue trays"],
-  delivery: ["front-door-delivery", "A person signs for a box at their front door"],
+  delivery: ["front-door-delivery", "A person signs a clipboard as a courier hands over boxes at the front door"],
   portals: ["patient-with-phone", "An older person smiles at a phone held by the person beside them"],
-  nursing: ["nurse-and-patient", "A nurse in a blue tunic laughs with an older patient in an armchair"],
+  nursing: ["nurse-and-patient", "A nurse in a blue tunic laughs with an older patient"],
   reporting: ["partner-review", "Three colleagues smile at a laptop during a meeting"],
   pmr: ["two-clinicians", "Two people in white coats talk through what is on their screens"],
   security: ["clinician-at-laptop", "A person in a white coat works at a laptop in a tidy office"],
   providers: ["service-desk", "Colleagues work at computers in a bright office with trees outside"],
   pharmacies: ["pharmacy-aisle", "A pharmacist in a white coat reads a label beside tall shelves"],
   supply: ["courier-on-foot", "A courier in a brown jacket carries boxes along a city street"],
-  treatment: ["nurse-listening", "A nurse in a green tunic leans in to listen to an older patient"],
+  treatment: ["nurse-listening", "A nurse in a green tunic leans in and smiles at an older patient"],
   planning: ["planning-meeting", "Two colleagues smile across the table at a planning meeting"],
 } satisfies Record<string, PhotoRef>;
 

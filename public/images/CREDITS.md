@@ -23,3 +23,5 @@ another NYMO site. The people shown are not NYMO staff, patients or users, and n
 | courier-on-foot | Maarten van den Heuvel | https://unsplash.com/photos/KSQgzzn3dW0 |
 | nurse-listening | Age Cymru | https://unsplash.com/photos/qW3DLnehg9w |
 | planning-meeting | UK Black Tech | https://unsplash.com/photos/LRn6do1x6tI |
+
+Photos are cropped. Shop names on background signs in `stock-check` and lettering on the glass wall in `partner-review` were painted out.

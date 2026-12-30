@@ -95,7 +95,7 @@ Saved at `public/images/<name>-<width>.webp` and `.avif`, `hero-home-visit` (3:2
 wide, the others (16:9) at 480, 800 and 1200px. Names, photographers and links: `public/images/CREDITS.md`. A photo with
 any file missing is not shown, and the page still works.
 
-Until the photo files are added, the homepage hero shows the globe and the other pages show their photo-free layout.
+If a photo file is missing, the homepage hero falls back to the globe and the other pages to their photo-free layout.
 
 ## Still to confirm with NYMO (from the brief)
 

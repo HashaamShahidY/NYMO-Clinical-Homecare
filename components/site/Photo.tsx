@@ -45,7 +45,7 @@ export function HeroPhoto({ src }: { src: PhotoRef }) {
 export function HeroBackdrop({ src }: { src: PhotoRef }) {
   return (
     <figure className="hero-photo">
-      <Photo src={src} priority sizes="(max-width: 1180px) 100vw, 100vw" widths={HERO_WIDTHS} />
+      <Photo src={src} priority sizes="(max-width: 1180px) 100vw, min(1110px, max(62vw, 900px))" widths={HERO_WIDTHS} />
     </figure>
   );
 }

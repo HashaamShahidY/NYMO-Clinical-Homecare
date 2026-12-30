@@ -80,7 +80,7 @@ export function RecordLine() {
   return (
     <div className="rec" data-pick="" role="group" aria-label="Example patient record with a supply-cycle line">
       <div className="rec-line">
-        <div className="rec-top"><p><small>Patient record</small><b>{WHO}</b></p><p className="rec-meta"><b>Supply 4 of 6</b><small>{HOSP[0]}</small></p></div>
+        <div className="rec-top"><p><small>Patient record</small><b>E. Marsh</b></p><p className="rec-meta"><b>Supply 4 of 6</b><small>{HOSP[0]}</small></p></div>
         <ol className="stops">
           {STOPS.map((s, i) => (
             <li key={s.t} className={s.c}>

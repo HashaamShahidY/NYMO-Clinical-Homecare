@@ -206,7 +206,7 @@ p a[href^="tel:"],.topbar a,.verify-help a,.call a{padding-block:4px}
 /* smallest phones: the menu button must stay on the screen */
 @media (max-width:374px){.hdr .logo-word span{display:none}.hdr .btn-primary{padding-inline:14px}}
 /* wrapped links keep the arrow beside the last word */
-@media (max-width:1180px){.link-arrow{display:inline-block;padding-block:6px}.ticks+.link-arrow{margin-top:14px}.link-arrow svg{display:inline-block;vertical-align:-2px;margin-left:8px}}
+@media (max-width:1180px){.link-arrow{display:inline-block;padding-block:9px}.ticks+.link-arrow{margin-top:14px}.link-arrow svg{display:inline-block;vertical-align:-2px;margin-left:8px}}
 .sec-sand .ticks li::before{background-color:#fff}
 .ticks.two{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 40px}
 .sub-h{font-size:22px;margin:56px 0 20px}
@@ -356,10 +356,11 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.hero:not(.has-photo) .hero-visual{min-height:0}.hero:not(.has-photo) .hero-visual .globe{display:none}}
 .hero.has-photo{background:var(--ink)}
 .hero-photo{position:absolute;inset:0;margin:0;z-index:0;overflow:hidden;background:var(--ink)}
-.hero-photo picture{position:absolute;top:0;left:calc(50% - 130px);width:max(calc(50vw + 130px),900px);max-width:1220px;aspect-ratio:3/2;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 15%,#000 86%,transparent 100%),linear-gradient(180deg,#000 58%,transparent 98%);-webkit-mask-composite:source-in;
-  mask-image:linear-gradient(90deg,transparent 0,#000 15%,#000 86%,transparent 100%),linear-gradient(180deg,#000 58%,transparent 98%);mask-composite:intersect}
-.hero-photo img{object-position:50% 30%;filter:saturate(.9) contrast(1.04) brightness(.98)}
+.hero-photo{--w:min(1110px,max(calc(50vw + 130px),900px))}
+.hero-photo picture{position:absolute;top:0;left:calc(50% - 130px);width:max(calc(50vw + 130px),var(--w));height:calc(var(--w)/1.5);-webkit-mask-size:var(--w) 100%;mask-size:var(--w) 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.035) 3.3%,rgba(0,0,0,0.210) 6.7%,rgba(0,0,0,0.500) 10.0%,rgba(0,0,0,0.790) 13.3%,rgba(0,0,0,0.965) 16.7%,rgba(0,0,0,1.000) 20.0%,rgba(0,0,0,1.000) 74.0%,rgba(0,0,0,0.965) 78.3%,rgba(0,0,0,0.790) 82.7%,rgba(0,0,0,0.500) 87.0%,rgba(0,0,0,0.210) 91.3%,rgba(0,0,0,0.035) 95.7%,rgba(0,0,0,0.000) 100.0%),linear-gradient(180deg,rgba(0,0,0,1.000) 54.0%,rgba(0,0,0,0.965) 61.5%,rgba(0,0,0,0.790) 69.0%,rgba(0,0,0,0.500) 76.5%,rgba(0,0,0,0.210) 84.0%,rgba(0,0,0,0.035) 91.5%,rgba(0,0,0,0.000) 99.0%);-webkit-mask-composite:source-in;
+  mask-image:linear-gradient(90deg,rgba(0,0,0,0.000) 0.0%,rgba(0,0,0,0.035) 3.3%,rgba(0,0,0,0.210) 6.7%,rgba(0,0,0,0.500) 10.0%,rgba(0,0,0,0.790) 13.3%,rgba(0,0,0,0.965) 16.7%,rgba(0,0,0,1.000) 20.0%,rgba(0,0,0,1.000) 74.0%,rgba(0,0,0,0.965) 78.3%,rgba(0,0,0,0.790) 82.7%,rgba(0,0,0,0.500) 87.0%,rgba(0,0,0,0.210) 91.3%,rgba(0,0,0,0.035) 95.7%,rgba(0,0,0,0.000) 100.0%),linear-gradient(180deg,rgba(0,0,0,1.000) 54.0%,rgba(0,0,0,0.965) 61.5%,rgba(0,0,0,0.790) 69.0%,rgba(0,0,0,0.500) 76.5%,rgba(0,0,0,0.210) 84.0%,rgba(0,0,0,0.035) 91.5%,rgba(0,0,0,0.000) 99.0%);mask-composite:intersect}
+.hero-photo img{object-position:50% 30%}
 .hero-photo::before,.hero-photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none}
 /* cobalt grade over the whole scene, then one low amber light behind the record, like a lamp in a kitchen */
 .hero-photo::before{background:linear-gradient(200deg,rgba(43,79,160,.38),transparent 46%),radial-gradient(520px 260px at calc(50% + 250px) 86%,rgba(242,184,75,.2),transparent 70%)}
@@ -368,6 +369,19 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 .hero.has-photo .net{opacity:.3;z-index:1;-webkit-mask-image:linear-gradient(90deg,#000 22%,transparent 46%);mask-image:linear-gradient(90deg,#000 22%,transparent 46%)}
 .hero.has-photo::before{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;z-index:3;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--on-dark) 60%,transparent),transparent)}
 @media (min-width:1181px){.hero.has-photo .hero-visual{align-self:end}}
+/* both faces stay above the record card: the photo is sized from the screen height as well as the width
+   (the patient's chin sits at 42% of the photo's width), and short screens drop the card's bottom row */
+@media (min-width:1181px){
+  .hero.has-photo .hero-grid{min-height:min(880px,calc(100vh - 116px))}
+  /* the layer runs on to the window edge, so its own edge never shows inside the hero */
+  .hero-photo picture img{width:var(--w)}
+  .hero-photo{--w:min(1110px,max(calc(50vw + 130px),900px),max(750px,calc((100vh - 533px)*2.38)))}
+}
+@media (min-width:1181px) and (max-height:880px){
+  .hero.has-photo .rec-facts{display:none}
+  .hero-photo{--w:min(1110px,max(calc(50vw + 130px),900px),max(750px,calc((100vh - 438px)*2.38)))}
+}
+@media (min-width:1181px) and (max-height:760px){.hero.has-photo .hero-grid{min-height:620px;padding-block:32px 28px}}
 /* narrow desktops: more room for the record */
 @media (min-width:1181px) and (max-width:1320px){.hero-grid{gap:32px;grid-template-columns:minmax(0,470px) minmax(0,1fr)}}
 @media (max-width:1180px){
@@ -377,7 +391,7 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
   /* photo across the top, melting into the ink; the headline starts where it fades */
   .hero.has-photo .hero-photo{position:relative;height:clamp(280px,54vw,540px)}
   .hero-photo picture{inset:0 0 2px;width:100%;height:auto;max-width:none;aspect-ratio:auto;-webkit-mask-image:none;mask-image:none}
-  .hero-photo img{object-position:50% 22%}
+  .hero-photo img{object-position:50% 0}
   .hero-photo::before{background:linear-gradient(200deg,rgba(43,79,160,.3),transparent 50%)}
   .hero-photo::after{background:linear-gradient(180deg,rgba(10,23,48,.35),transparent 26%,rgba(10,23,48,.2) 60%,var(--ink) 95%)}
   .hero.has-photo .hero-grid{margin-top:-40px;padding-top:0}
@@ -580,6 +594,7 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 .trio dt{font-size:12.5px;color:var(--muted)}
 .trio dd{margin:0;font-size:22px;font-weight:800;color:var(--navy);line-height:1.2}
 .dash-tiles.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:360px){.dash-tiles.three{grid-template-columns:minmax(0,1fr)}}
 .picks.two-up{grid-template-columns:repeat(2,minmax(0,1fr))}
 .temp-chart{display:block;width:100%;height:auto;margin-top:10px}
 .temp-chart text{font-size:10px;fill:var(--muted)}
