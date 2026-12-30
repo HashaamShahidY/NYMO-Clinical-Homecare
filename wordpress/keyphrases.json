@@ -1,0 +1,17 @@
+{
+  "/": "clinical homecare software",
+  "/clinical-homecare-management-software/": "clinical homecare management software",
+  "/clinical-homecare-pharmacy-software/": "homecare pharmacy software",
+  "/patient-onboarding/": "patient onboarding",
+  "/prescription-supply-cycles/": "homecare medicines management software",
+  "/specialist-dispensing/": "specialist dispensing",
+  "/inventory-consignment-stock/": "consignment stock",
+  "/delivery-cold-chain/": "cold chain",
+  "/patient-hospital-portals/": "patient and hospital portals",
+  "/homecare-nursing/": "homecare nursing",
+  "/reporting-audit-trails/": "homecare KPI reporting",
+  "/nymo-pmr-prescribing/": "PMR and prescribing",
+  "/security-compliance-integrations/": "security and integrations",
+  "/pricing/": "clinical homecare software pricing",
+  "/book-a-demo/": "book a demo"
+}
