@@ -202,7 +202,7 @@ svg.inl{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-r
 @media (min-width:761px){.sec-pale:has(+ .sec-dark){margin-bottom:-40px;padding-bottom:calc(var(--section) + 40px)}}
 /* phone numbers never break across lines, and are tall enough to tap */
 a[href^="tel:"]{white-space:nowrap}
-p a[href^="tel:"],.topbar a,.verify-help a,.call a{padding-block:4px}
+p a[href^="tel:"],.topbar a,.call a{padding-block:4px}
 /* smallest phones: the menu button must stay on the screen */
 @media (max-width:374px){.hdr .logo-word span{display:none}.hdr .btn-primary{padding-inline:14px}}
 /* wrapped links keep the arrow beside the last word */
@@ -279,7 +279,6 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){main>section:nth-of-type(n+4),.ftr{content-visibility:auto;contain-intrinsic-size:auto 900px}}
 /* An opened menu can be reached with Tab at once, not only after its fade */
 .nav>div.open .mega{transition:opacity .18s,transform .18s var(--ease),visibility 0s}
-.form-warn-text{display:block}
 
 /* ---------- small screen parts ---------- */
 .oc-cross{position:absolute;top:0;width:1.5px;margin-left:-.75px;background:var(--navy);opacity:.5;pointer-events:none}
@@ -635,3 +634,6 @@ picture img{display:block;width:100%;height:100%;object-fit:cover}
 @media (min-width:701px){@container (max-width:520px){.pp .rv.two-col li{grid-template-columns:minmax(0,1fr);gap:6px}.pp .rv li>.pill{justify-self:start}}}
 @media (max-width:1024px){.ftr a{display:inline-block;padding-block:4px}}
 @media (max-width:420px){.qb .btn{white-space:normal}}
+
+/* room under the form heading, now that nothing sits between it and the first field */
+.form-card h2{margin-bottom:18px}
